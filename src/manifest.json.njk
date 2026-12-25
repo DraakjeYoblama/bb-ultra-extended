@@ -42,14 +42,16 @@ permalink: manifest.json
             "module-loader.js"
         ]
     },
-    {% elif chrome %}
+    {% elif browser == "chrome" %}
     "background": {
         "service_worker": "module-loader.js"
     },
-    {% endif -%}
+    {% endif %}
     "permissions": [
         "scripting",
-        "storage",
+        "storage"{% if browser == "chrome" %}
+    ],
+    "host_permissions": [{% else %},{% endif %}
         "*://*.api.blackboard.com/*",
         "*://*/ultra/*"
     ]
