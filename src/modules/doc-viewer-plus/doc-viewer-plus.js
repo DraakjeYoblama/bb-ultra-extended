@@ -1,5 +1,5 @@
 // Credits to Raj Kundu for the original script
-// from Bb Doc Viewer+ (https://github.com/rajkundu/bb-doc-viewer-plus)
+// from Bb Doc Viewer+ (https://github.com/rajkundu/bb-doc-viewer-plus) under MIT License
 
 function getFilenameFromUri(uri) {
     return decodeURI(decodeURI(decodeURI(uri).split("%26").find((s) => s.includes("filename")).split('UTF-8').pop().split('%27%27').pop()));

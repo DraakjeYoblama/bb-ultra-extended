@@ -1,5 +1,5 @@
 // Credits to Tarik Kirgin for the original script
-// from Blackboard Native PDF Viewer (https://github.com/tarikkirgin/blackboard-native-pdf-viewer)
+// from Blackboard Native PDF Viewer (https://github.com/tarikkirgin/blackboard-native-pdf-viewer) under GPLv3 License
 
 
 // run processing when called from observer

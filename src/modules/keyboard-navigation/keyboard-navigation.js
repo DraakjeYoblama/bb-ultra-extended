@@ -1,5 +1,5 @@
 // Credits to Raj Kundu for the original script
-// from Bb Doc Viewer+ (https://github.com/rajkundu/bb-doc-viewer-plus)
+// from Bb Doc Viewer+ (https://github.com/rajkundu/bb-doc-viewer-plus) under MIT License
 
 let modalSelector = '.ms-Layer';
 let modalOpen = false;
