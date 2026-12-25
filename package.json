@@ -1,6 +1,6 @@
 {
     "name": "bb-ultra-extended",
-    "version": "1.2.0",
+    "version": "1.3.0",
     "description": "Multitool browser add-on for Blackboard Learn Ultra",
     "author": "Douwe Somers",
     "license": "GPL-3.0-only",
@@ -22,12 +22,11 @@
         "chrome:cleancopy": "npx del-cli _dist/chrome && npx @11ty/eleventy --config=.eleventy.chrome.js",
         "chrome:build": "npm run chrome:cleancopy && npm run chrome:buildcurrent",
         "chrome:buildcurrent": "npx web-ext build --source-dir _dist/chrome --artifacts-dir _dist --filename={name}-chrome-{version}.zip --overwrite-dest",
-        "chrome:lint": "npx web-ext lint --source-dir _dist/chrome",
         "clean": "npx del-cli _dist"
     },
     "devDependencies": {
         "@11ty/eleventy": "^3.0.0",
-        "web-ext": "^10.1.0",
-        "del-cli": "^7.0.0"	
+        "del-cli": "^8.0.0",
+        "web-ext": "^10.0.0"
     }
 }
