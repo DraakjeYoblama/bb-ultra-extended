@@ -20,9 +20,9 @@ document.addEventListener('keydown', (event) => {
     );
     // Esc pressed and no modals are currently open
     if (event.key === "Escape" && !modalOpen) {
-        let closeButtons = [...document.querySelectorAll("button.bb-close")];
-        if (closeButtons.length > 0) {
-            closeButtons.pop().click();
+        let closeButton = document.querySelector('[data-analytics-id="course.content.header.exit"]');
+        if (closeButton) {
+            closeButton.click();
         }
     } else if (event.key === "ArrowLeft" && !modalOpen && !isTyping) {
         const prevButton = document.querySelector('.js-content-navigator-previous button');
